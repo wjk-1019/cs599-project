@@ -1,0 +1,34 @@
+# Core
+langchain>=0.3.25
+langchain-openai>=0.3.16
+langchain-core>=1.4.0
+langchain-community>=0.4.0
+langchain-experimental>=0.3.4
+
+# LangGraph
+langgraph>=0.6.0
+langgraph-prebuilt>=1.1.0
+langgraph-checkpoint>=4.1.0
+langgraph-supervisor>=0.0.29
+
+# MCP
+langchain-mcp-adapters>=0.1.1
+mcp>=1.0.0
+
+# DeepSeek (via OpenAI-compatible API)
+openai>=1.78.0
+
+# Data & Storage
+pydantic>=2.11.0
+python-dotenv>=1.0.0
+pymysql>=1.1.1
+
+# Browser Automation
+selenium>=4.30.0
+beautifulsoup4>=4.12.0
+
+# Evaluation & Observability
+rich>=13.0.0
+
+# Testing
+pytest>=8.0.0

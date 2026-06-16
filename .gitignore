@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.idea/
+.vscode/
+temp/
+*.log
+.checkpoints/
+node_modules/
+*.egg-info/
+dist/
+build/
+.DS_Store
