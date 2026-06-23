@@ -95,3 +95,4 @@ python tests/test_agent.py
 - **multi**: 多智能体协作模式 - Supervisor 协调研究专家和代码专家
 - **workflow**: 工作流模式 - 多步骤推理状态机（分析 → 计划 → 执行）
 
+<img width="1915" height="992" alt="screenshot" src="https://github.com/user-attachments/assets/e25741f1-ffd8-4397-b5fe-b317a164ac91" />
